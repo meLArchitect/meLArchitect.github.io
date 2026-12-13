@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog | Melih Demir</title>
-<meta name="description" content="Melih Demir — kariyer, mühendislik ve öğrenme üzerine yazılar.">
+<title>Melih Demir | Teknik Blog</title>
+<meta name="description" content="Melih Demir — Elektrik-Elektronik Mühendisi. Optimizasyon, sinyal işleme, kablosuz haberleşme ve tıbbi cihaz testleri.">
 <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 <style>
 * { box-sizing: border-box; }
@@ -80,10 +80,11 @@ footer { text-align: center; padding: 16px; }
 
 <div class="ust">
   <nav class="menu">
-    <a href="../index.html"><span class="tr">Ana Sayfa</span><span class="en">Home</span></a>
-    <a href="../index.html#projeler"><span class="tr">Projeler</span><span class="en">Projects</span></a>
-    <a href="../index.html#videolar"><span class="tr">Videolar</span><span class="en">Videos</span></a>
-    <a href="index.html" class="aktif">Blog</a>
+    <a href="index.html" class="aktif"><span class="tr">Ana Sayfa</span><span class="en">Home</span></a>
+    <a href="#arastirma"><span class="tr">Araştırma</span><span class="en">Research</span></a>
+    <a href="#projeler"><span class="tr">Projeler</span><span class="en">Projects</span></a>
+    <a href="#videolar"><span class="tr">Videolar</span><span class="en">Videos</span></a>
+    <a href="blog.html">Blog</a>
   </nav>
   <div class="dil">
     <button id="btn-tr" onclick="dilSec('tr')">TR</button>
@@ -91,32 +92,161 @@ footer { text-align: center; padding: 16px; }
   </div>
 </div>
 
-<div class="blog-wrap">
-  <p class="komut" style="margin:0">mel@ankara:~$ ls blog/</p>
-  <h1><span class="tr">Kariyer Notları</span><span class="en">Career Notes</span></h1>
-  <p class="tr">Kariyer yolculuğumda öğrendiklerimi, okuduklarımı ve yanıldıklarımı burada yazıyorum. Özellikle mesleğe yeni başlayan mühendisler için.</p>
-  <p class="en">What I learn, read and get wrong along my career path, written down here. Especially for engineers just starting out.</p>
+<div class="wrap">
 
-  <!--
-    YENİ YAZI EKLEMEK İÇİN:
-    1) _sablon.html dosyasını kopyala, yeni bir adla kaydet (ör. ilk-is-gunum.html)
-    2) İçini doldur
-    3) Aşağıdaki listenin EN ÜSTÜNE yeni bir <div class="kart"> ... </div> ekle
-  -->
-  <div class="kartlar" style="grid-template-columns:1fr; margin-top:20px">
+  <aside class="sol">
+    <div class="foto"><img src="foto.jpeg" alt="Melih Demir"></div>
+    <h1>Melih Demir</h1>
+    <div class="unvan"><span class="tr">Elektrik-Elektronik Mühendisi</span><span class="en">Electrical &amp; Electronics Engineer</span></div>
 
-    <div class="kart">
-      <span class="tur">13.12.2026 · <span class="tr">Kariyer rehberi · PDF sunum</span><span class="en">Career guide · PDF deck</span></span>
-      <h3><a href="carnegie-kariyer-rehberi.html"><span class="tr">İnsanlarla çalışmak da bir mühendislik becerisidir</span><span class="en">Working with people is an engineering skill too</span></a></h3>
-      <p class="tr">Dale Carnegie'nin klasiğinden kariyerin başındaki mühendislere 30 ilke, 3 gerçek iş senaryosu ve 30 günlük bir uygulama planı. Türkçe ve İngilizce PDF.</p>
-      <p class="en">30 principles from Dale Carnegie's classic for early-career engineers, 3 real workplace scenarios and a 30-day practice plan. Turkish and English PDF.</p>
-      <div class="linkler"><a href="carnegie-kariyer-rehberi.html">→ <span class="tr">Oku</span><span class="en">Read</span></a></div>
+    <h2><span class="tr">&gt; Hakkımda</span><span class="en">&gt; About Me</span></h2>
+    <div class="terminal">
+      <p class="komut">mel@ankara:~$ whoami</p>
+      <p class="tr">Gündüzleri yenidoğan cihazlarını test ediyorum: sıcaklık, nem, ışık ve elektriksel güvenlik. Standartlara uygun performans testleriyle bu cihazların gerçekten güvenilir olmasını sağlamak işim.</p>
+      <p class="en">By day, I test neonatal medical devices: temperature, humidity, light and electrical safety. My job is to make sure these devices are truly reliable through standards-compliant performance testing.</p>
+      <p class="tr">Geceleri Kırıkkale Üniversitesi'nde yüksek lisans yapıyorum: sinyaller, kanallar ve optimizasyon algoritmaları.</p>
+      <p class="en">By night, I'm an M.Sc. student at Kırıkkale University: signals, channels and optimization algorithms.</p>
+      <p class="tr">Bu sayfa benim mühendislik defterim. Denediklerimi, yanıldıklarımı ve öğrendiklerimi buraya yazıyorum.</p>
+      <p class="en">This page is my engineering notebook. I write down what I try, where I go wrong and what I learn.</p>
     </div>
 
-  </div>
-</div>
+    <h2><span class="tr">&gt; Araçlar</span><span class="en">&gt; Toolbox</span></h2>
+    <div class="etiketler">
+      <span>Python</span><span>NumPy/SciPy</span><span>MATLAB</span><span>HTML/JS</span>
+      <span>IEC 60601</span><span>IPC J-STD-001</span><span>GA · PSO · GWO · ACO</span><span>FFT · FIR · IIR</span><span>OFDM · OTFS</span>
+    </div>
 
+    <h2><span class="tr">&gt; İletişim</span><span class="en">&gt; Contact</span></h2>
+    <p><a href="https://github.com/meLArchitect">GitHub</a></p>
+    <p><a href="https://www.youtube.com/@melihdemiree">YouTube</a></p>
+    <p><a href="https://www.linkedin.com/in/melihdemireee">LinkedIn</a></p>
+    <p>
+      <span class="eposta-btn" onclick="epostaAc()"><span class="tr">E-posta</span><span class="en">Email</span></span>
+      <span class="eposta-adres" id="eposta">melihdemiree.academic@gmail.com</span>
+    </p>
+  </aside>
+
+  <main class="sag">
+
+    <!-- ============ ARAŞTIRMA KONULARI ============ -->
+    <h2 id="arastirma"><span class="tr">Araştırma Konuları</span><span class="en">Research Topics</span></h2>
+
+    <details open>
+      <summary><span class="tr">Kablosuz Haberleşme</span><span class="en">Wireless Communications</span></summary>
+      <h4>OTFS vs OFDM</h4>
+      <p class="tr">OTFS modülasyonunun gecikme-Doppler düzlemindeki çalışma ilkesi, OFDM ile karşılaştırması ve üç IEEE makalesinin incelemesi; üstüne kendi Python benzetimim (Veh-A kanalı, 4 GHz, 500 km/s, 4-QAM).</p>
+      <p class="en">How OTFS works in the delay-Doppler domain, how it compares to OFDM, and a review of three IEEE papers; plus my own Python simulation (Veh-A channel, 4 GHz, 500 km/h, 4-QAM).</p>
+      <div class="bulgu tr">BER = 10⁻³ için OTFS ≈ 15,7 dB SNR yetiyor; tek katsayılı OFDM 24 dB'ye kadar bu hedefe ulaşamıyor. Hız arttıkça OFDM bozuluyor, OTFS bozulmuyor.</div>
+      <div class="bulgu en">OTFS needs ≈ 15.7 dB SNR for BER = 10⁻³; single-tap OFDM can't reach that target up to 24 dB. As speed rises OFDM degrades, OTFS doesn't.</div>
+      <div class="linkler">
+        <a href="https://youtu.be/owbvPYzO9jQ">▶ <span class="tr">Sunum videosu</span><span class="en">Presentation video</span></a>
+        <a href="https://github.com/meLArchitect/otfs-vs-ofdm-wireless-communication_otfs-vs-ofdm-kablosuz-haberlesme"><span class="tr">Kod + sonuçlar</span><span class="en">Code + results</span></a>
+      </div>
+      <h4><span class="tr">Diğer çalışmalar</span><span class="en">Other work</span></h4>
+      <ul>
+        <li class="tr">Semantik haberleşme: bit yerine anlamı iletmek üzerine çalışma</li>
+        <li class="en">Semantic communication: transmitting meaning instead of bits</li>
+        <li class="tr">Sayısal haberleşme: modülasyon, çok yollu kanal ve OFDM benzetimleri</li>
+        <li class="en">Digital communications: modulation, multipath channel and OFDM simulations</li>
+      </ul>
+    </details>
+    <details>
+      <summary><span class="tr">Optimizasyon</span><span class="en">Optimization</span></summary>
+      <h4><span class="tr">Super Heavy kalkış ve inişi için PID ayarı</span><span class="en">PID tuning for Super Heavy ascent and landing</span></h4>
+      <p class="tr">Starship Super Heavy iticisinin kalkış ve iniş fazları için kazanç programlamalı PID denetleyicileri altı farklı meta-sezgisel yöntemle ayarladık: GA, ACO<sub>R</sub>, PSO, GWO ve iki hibrit (GA-ACO<sub>R</sub>, PSO-GWO). Model, Kaggle'daki IFT-6/7/8 uçuş telemetrisiyle kalibre edildi; her yöntem 10 bağımsız koşuyla eğitildi ve 200 rastgele senaryoda test edildi. İrem Sert ile ortak bildiri.</p>
+      <p class="en">We tuned gain-scheduled PID controllers for the ascent and landing phases of Starship's Super Heavy booster with six metaheuristics: GA, ACO<sub>R</sub>, PSO, GWO and two hybrids (GA-ACO<sub>R</sub>, PSO-GWO). The model is calibrated against Kaggle IFT-6/7/8 flight telemetry; each method was trained in 10 independent runs and tested on 200 randomized scenarios. Joint paper with İrem Sert.</p>
+      <div class="bulgu tr">İnişte maliyet J 2,26 → 1,35 (elle ayara göre ~%40 düşük); takip hatası (IAE) 64,7 m → 33,4 m; en yüksek temas hızı 2,95 → 1,70 m/s. Optimize edilen yöntemler birbirine çok yakın sonuç verdi; asıl fark rastgele aramaya ve elle ayara karşı.</div>
+      <div class="bulgu en">Landing cost J 2.26 → 1.35 (~40% below hand tuning); tracking error (IAE) 64.7 m → 33.4 m; peak touchdown speed 2.95 → 1.70 m/s. The optimized methods landed very close to each other; the real gap is against random search and manual tuning.</div>
+      <div class="linkler">
+        <a href="https://melarchitect.github.io/super-heavy-pid-lab/">▶ <span class="tr">Etkileşimli lab</span><span class="en">Interactive lab</span></a>
+        <a href="https://github.com/meLArchitect/starship-pid-bildiri_starship-pid-paper"><span class="tr">Bildiri + kod</span><span class="en">Paper + code</span></a>
+      </div>
+    </details>
+    <details>
+      <summary><span class="tr">Dijital Sinyal İşleme</span><span class="en">Digital Signal Processing</span></summary>
+      <h4><span class="tr">Starship telemetrisinde gürültü analizi ve optimize filtreler</span><span class="en">Noise analysis and optimized filters for Starship telemetry</span></h4>
+      <p class="tr">IFT-6/7/8 uçuşlarının hız ve irtifa telemetrisinde FFT/Welch ile gürültüyü inceledik; hareketli ortalama, FIR ve Butterworth filtrelerinin parametrelerini GA (ben) ve PSO (İrem Sert) ile optimize ettik. Amaç fonksiyonu; hata, türev hatası, gecikme ve olay tespit hatasını birlikte cezalandırıyor.</p>
+      <p class="en">We analysed noise in the speed and altitude telemetry of flights IFT-6/7/8 with FFT/Welch, and optimized moving-average, FIR and Butterworth filter parameters using GA (me) and PSO (İrem Sert). The objective jointly penalizes error, derivative error, delay and event-detection error.</p>
+      <div class="bulgu tr">İrtifa gürültüsü beyaz ve kuantalama kaynaklı (kuram 0,289 km, ölçülen 0,26–0,29 km). İrtifada Butterworth ile J 3,08 → 1,56, olay hatası 5,4 s → 1,1 s. Hızın SNR'si 49–56 dB olduğu için gerçek zamanlı filtre gerekmiyor. GA ve PSO 60/60 koşuda aynı optimuma ulaştı (p = 0,199).</div>
+      <div class="bulgu en">Altitude noise is white quantization noise (theory 0.289 km, measured 0.26–0.29 km). Butterworth on altitude: J 3.08 → 1.56, event error 5.4 s → 1.1 s. Speed SNR is 49–56 dB, so no real-time filter is needed. GA and PSO reached the same optimum in 60/60 runs (p = 0.199).</div>
+      <div class="linkler">
+        <a href="https://melarchitect.github.io/starship-dsp-filtre-lab/">▶ <span class="tr">Etkileşimli özet</span><span class="en">Interactive summary</span></a>
+        <a href="https://github.com/meLArchitect/starship-telemetri-gurultu-filtre-dsp_starship-telemetry-noise-filter-dsp"><span class="tr">Makale + sunum + kod</span><span class="en">Paper + slides + code</span></a>
+      </div>
+    </details>
+    <details>
+      <summary><span class="tr">Tıbbi Cihaz Testleri</span><span class="en">Medical Device Testing</span></summary>
+      <p class="tr">Yenidoğan kuvözleri, fototerapi üniteleri ve radyant ısıtıcılar için fonksiyonel ve uygunluk testleri yapıyorum. Bir bebeğin güvenliği sıcaklığın ±0,5 °C içinde kalmasına bağlı olabildiği için ölçüm zinciri, kalibrasyon ve raporlama burada her şey demek.</p>
+      <p class="en">I run functional and compliance tests on neonatal incubators, phototherapy units and radiant warmers. When an infant's safety can depend on temperature staying within ±0.5 °C, the measurement chain, calibration and reporting are everything.</p>
+      <ul>
+        <li class="tr">IEC 60601-1 temel güvenlik ve 60601-1-2 EMC; cihaza özel 60601-2-19 (kuvöz), 60601-2-21 (radyant ısıtıcı), 60601-2-50 (fototerapi)</li>
+        <li class="en">IEC 60601-1 basic safety and 60601-1-2 EMC; device-specific 60601-2-19 (incubators), 60601-2-21 (radiant warmers), 60601-2-50 (phototherapy)</li>
+        <li class="tr">Çevresel testler: termal şok, titreşim, nem</li>
+        <li class="en">Environmental testing: thermal shock, vibration, humidity</li>
+        <li class="tr">Ölçüm cihazı kalibrasyon takibi ve tolerans uygunluğu</li>
+        <li class="en">Measurement-equipment calibration tracking and tolerance checks</li>
+        <li class="tr">IPC J-STD-001 sertifikalı lehim ve montaj kalitesi</li>
+        <li class="en">IPC J-STD-001 certified soldering and assembly quality</li>
+      </ul>
+    </details>
+
+    <!-- ============ PROJELER ============ -->
+    <h2 id="projeler"><span class="tr">Projeler</span><span class="en">Projects</span></h2>
+    <div class="kartlar">
+      <div class="kart">
+        <span class="tur">HTML · <span class="tr">canlı</span><span class="en">live</span></span>
+        <h3>Super Heavy PID Lab</h3>
+        <p class="tr">Tarayıcıda Super Heavy'yi kaldır ve indir: GA, ACO<sub>R</sub>, PSO ve GWO ile ayarlanmış PID'leri yan yana dene.</p>
+        <p class="en">Fly Super Heavy in your browser: try GA, ACO<sub>R</sub>, PSO and GWO-tuned PIDs side by side.</p>
+        <div class="linkler"><a href="https://melarchitect.github.io/super-heavy-pid-lab/">▶ Demo</a><a href="https://github.com/meLArchitect/super-heavy-pid-lab">GitHub</a></div>
+      </div>
+      <div class="kart">
+        <span class="tur">Python</span>
+        <h3><span class="tr">Starship PID Bildirisi</span><span class="en">Starship PID Paper</span></h3>
+        <p class="tr">6 meta-sezgisel, 10 koşu, 200 test senaryosu; kod, veriler ve tüm tablolar.</p>
+        <p class="en">6 metaheuristics, 10 runs, 200 test scenarios; code, data and every table.</p>
+        <div class="linkler"><a href="https://github.com/meLArchitect/starship-pid-bildiri_starship-pid-paper">GitHub</a></div>
+      </div>
+      <div class="kart">
+        <span class="tur">HTML · <span class="tr">canlı</span><span class="en">live</span></span>
+        <h3>Starship DSP Filter Lab</h3>
+        <p class="tr">Telemetri gürültüsü ve GA/PSO ile optimize filtrelerin animasyonlu özeti.</p>
+        <p class="en">Animated summary of telemetry noise and GA/PSO-optimized filters.</p>
+        <div class="linkler"><a href="https://melarchitect.github.io/starship-dsp-filtre-lab/">▶ Demo</a><a href="https://github.com/meLArchitect/starship-dsp-filtre-lab">GitHub</a></div>
+      </div>
+      <div class="kart">
+        <span class="tur">Python</span>
+        <h3><span class="tr">Telemetri Gürültü ve Filtre</span><span class="en">Telemetry Noise &amp; Filters</span></h3>
+        <p class="tr">DSP ortak projesi: TR/EN makale, 12 slaytlık sunum ve tekrar üretilebilir kod.</p>
+        <p class="en">DSP joint project: TR/EN paper, 12-slide deck and reproducible code.</p>
+        <div class="linkler"><a href="https://github.com/meLArchitect/starship-telemetri-gurultu-filtre-dsp_starship-telemetry-noise-filter-dsp">GitHub</a></div>
+      </div>
+      <div class="kart">
+        <span class="tur">Python</span>
+        <h3>OTFS vs OFDM</h3>
+        <p class="tr">Yüksek hızlı kanalda OTFS ve OFDM'nin BER karşılaştırması, rapor ve sunum.</p>
+        <p class="en">BER comparison of OTFS and OFDM in a high-mobility channel, with report and slides.</p>
+        <div class="linkler"><a href="https://youtu.be/owbvPYzO9jQ">▶ Video</a><a href="https://github.com/meLArchitect/otfs-vs-ofdm-wireless-communication_otfs-vs-ofdm-kablosuz-haberlesme">GitHub</a></div>
+      </div>
+      <div class="kart">
+        <span class="tur">Blog</span>
+        <h3><span class="tr">Kariyer Notları</span><span class="en">Career Notes</span></h3>
+        <p class="tr">Kariyerin başındakiler için yazılar. İlk yazı: Dale Carnegie'den mühendislere 30 ilke (PDF sunum).</p>
+        <p class="en">Writing for people early in their careers. First post: 30 principles from Dale Carnegie for engineers (PDF deck).</p>
+        <div class="linkler"><a href="blog.html">→ Blog</a></div>
+      </div>
+    </div>
+
+    <!-- ============ VİDEOLAR ============ -->
+    <h2 id="videolar"><span class="tr">Videolar</span><span class="en">Videos</span></h2>
+    <p class="tr">Çalışmalarımın sunum videoları. Tamamı <a href="https://www.youtube.com/@melihdemiree" style="color:#000">YouTube kanalımda</a>.</p>
+    <p class="en">Presentation videos of my work. All of them are on <a href="https://www.youtube.com/@melihdemiree" style="color:#000">my YouTube channel</a>.</p>
+    <div id="video-listesi"></div>
+
+  </main>
+</div>
 <footer>© 2026 Melih Demir</footer>
+
 <script>
 // Ortak dil seçici: html lang değişir, CSS .tr / .en bloklarını gösterir-gizler.
 function dilSec(dil) {
@@ -135,6 +265,19 @@ function epostaAc() {
   try { k = localStorage.getItem("dil") || "tr"; } catch (e) {}
   dilSec(k);
 })();
+</script>
+<script>
+// YENİ VİDEO EKLEMEK İÇİN: bu listeye bir satır ekle. id = youtu.be/ sonrasındaki 11 karakter.
+const videolar = [
+  { id: "owbvPYzO9jQ", tr: "OTFS vs OFDM — Kablosuz Haberleşme sunumu (TR)", en: "OTFS vs OFDM — Wireless Communications presentation (TR audio)" },
+  // { id: "XXXXXXXXXXX", tr: "Starship PID bildirisi sunumu", en: "Starship PID paper presentation" },
+];
+document.getElementById("video-listesi").innerHTML = videolar.map(v => `
+  <div class="kart" style="margin-bottom:16px">
+    <h3><span class="tr">${v.tr}</span><span class="en">${v.en}</span></h3>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${v.tr}" loading="lazy"
+      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  </div>`).join("");
 </script>
 </body>
 </html>
